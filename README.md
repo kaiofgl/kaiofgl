@@ -8,7 +8,7 @@
 Desenvolvendo soluções escaláveis, experiências digitais e sistemas de alto desempenho.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaiofgl/)
-[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:the.kaiolazaro16gmail.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-5B34D6?style=flat-square)](https://kaiofgl.github.io/)
 
 </div>
 
@@ -19,6 +19,20 @@ Sou desenvolvedor Full Stack, localizado em Franca, São Paulo, Brasil, com expe
 Atuo de ponta a ponta no ciclo de desenvolvimento de software, desde a arquitetura e implementação até a infraestrutura, deploy e manutenção.
 
 Tenho como foco a qualidade de código, escalabilidade, performance e experiência do usuário, utilizando inteligência artificial como ferramenta estratégica no desenvolvimento de software.
+
+## Projetos no ar
+
+Todos abrem direto no navegador, sem cadastro. O portfólio completo está em **[kaiofgl.github.io](https://kaiofgl.github.io/)**.
+
+| | Projeto | O que faz | Feito com |
+|---|---|---|---|
+| [<img src="https://kaiofgl.github.io/img/legendame.jpg" width="220" alt="Tela do LegendaMe">](https://kaiofgl.github.io/legendame/) | **[LegendaMe](https://kaiofgl.github.io/legendame/)**<br>[código](https://github.com/kaiofgl/legendame) | Legendas automáticas para vídeos, com transcrição dentro do navegador | Next.js, Whisper, WebGPU |
+| [<img src="https://kaiofgl.github.io/img/maquina-de-cursos.jpg" width="220" alt="Painel da Máquina de Cursos">](https://kaiofgl.github.io/maquina-de-cursos/) | **[Máquina de Cursos](https://kaiofgl.github.io/maquina-de-cursos/)**<br>[como foi feita](https://github.com/kaiofgl/maquina-de-cursos) | Plataforma de cursos com área do aluno, painel do produtor e admin | Next.js, Prisma, multi-tenant |
+| [<img src="https://kaiofgl.github.io/img/invest-ai.jpg" width="220" alt="Tela do INVEST.AI">](https://kaiofgl.github.io/invest-ai/) | **[INVEST.AI](https://kaiofgl.github.io/invest-ai/)**<br>[código](https://github.com/kaiofgl/invest-ai) | Simulador de trading com preço real, backtest e robô | JavaScript, Electron |
+| [<img src="https://kaiofgl.github.io/img/koffe-deck.jpg" width="220" alt="Galeria do Koffe Deck">](https://kaiofgl.github.io/koffe-deck/) | **[Koffe Deck](https://kaiofgl.github.io/koffe-deck/)**<br>[código](https://github.com/kaiofgl/koffe-deck) | Transforma texto em apresentação de slides | Next.js, TypeScript |
+| [<img src="https://kaiofgl.github.io/img/sites-demo.jpg" width="220" alt="Site de pizzaria">](https://kaiofgl.github.io/sites-demo/) | **[Sites para negócios](https://kaiofgl.github.io/sites-demo/)**<br>[código](https://github.com/kaiofgl/sites-demo) | Cinco sites com pedido e agendamento | HTML, CSS, JavaScript |
+| [<img src="https://kaiofgl.github.io/img/avatar-studio.jpg" width="220" alt="Avatares do Avatar Studio">](https://kaiofgl.github.io/avatar-studio/) | **[Avatar Studio](https://kaiofgl.github.io/avatar-studio/)**<br>[código](https://github.com/kaiofgl/avatar-studio) | Personagens digitais com prompts consistentes | React, Vite, IndexedDB |
+| [<img src="https://kaiofgl.github.io/img/autoedit.jpg" width="220" alt="Tela do AutoEdit">](https://github.com/kaiofgl/autoedit) | **[AutoEdit](https://github.com/kaiofgl/autoedit)** | Cortes automáticos a partir de vídeos longos | Python, FFmpeg, NumPy |
 
 ## Tech Stack
 
@@ -75,22 +89,12 @@ Tenho como foco a qualidade de código, escalabilidade, performance e experiênc
 - Automação de processos e integração de inteligência artificial
 - Desenvolvimento de sistemas corporativos e soluções SaaS
 
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=kaiofgl&show_icons=true&hide_border=true&bg_color=18181B&title_color=FFFFFF&text_color=A1A1AA&icon_color=38BDF8&include_all_commits=true" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiofgl&layout=compact&hide_border=true&bg_color=18181B&title_color=FFFFFF&text_color=A1A1AA" />
-
-</div>
-
 ---
 
 <div align="center">
 
 **Building software. Solving problems. Creating impact.**
 
-[kaiofelipe.dev](https://www.kaiofelipe.dev/)
+[kaiofgl.github.io](https://kaiofgl.github.io/)
 
 </div>
